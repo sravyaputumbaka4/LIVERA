@@ -1,0 +1,1 @@
+Backend integration is intentionally not wired to an unvalidated classifier yet. The verified preparation pipeline is in `scripts/`. Add inference endpoints only after each modality model and its input/output contract are defined and tested.
